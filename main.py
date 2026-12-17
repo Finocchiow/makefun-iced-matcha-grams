@@ -5,8 +5,8 @@ from pathlib import Path
 
 RECIPE = (
     "Iced Matcha Latte (350g glass)\n"
-    "Whisk 4g ceremonial matcha with 40g water at 75C until frothy, no lumps. "
-    "Stir in 12g honey or sugar while warm. Fill the glass with 120g ice, "
+    "Sift 4g ceremonial matcha, whisk with 40g water at 75C until frothy, no lumps. "
+    "Stir in 12g honey while warm. Fill the glass with 100g ice, "
     "pour in 180g cold milk, then slowly pour the matcha over the back of a spoon "
     "so it layers green on white. Stir before drinking.\n"
     "Tip: keep water at 75C, never boiling; hotter water makes matcha bitter, "
